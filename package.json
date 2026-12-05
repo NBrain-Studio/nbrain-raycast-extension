@@ -1,0 +1,63 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "nbrain-mena-compliance",
+  "title": "NBrain MENA E-Invoice & Payment QR Inspector",
+  "description": "Inspect Saudi ZATCA Phase 2 TLV QR codes, MENA EMVCo Payment QRs (Meeza/InstaPay/mada/Jaywan), and UAE 15-digit Emirates IDs directly from Raycast on Windows and macOS.",
+  "icon": "command-icon.png",
+  "author": "nadeembadr",
+  "contributors": [
+    "nadeembadr"
+  ],
+  "categories": [
+    "Developer Tools",
+    "Finance",
+    "Data"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "inspect-zatca-tlv",
+      "title": "Inspect Saudi ZATCA QR (Base64 TLV)",
+      "subtitle": "NBrain Compliance",
+      "description": "Decode Saudi ZATCA Phase 1 & Phase 2 Base64 TLV QR payloads locally with zero network calls.",
+      "mode": "view"
+    },
+    {
+      "name": "inspect-emvco-qr",
+      "title": "Inspect MENA Payment QR (InstaPay / Meeza / mada / Jaywan)",
+      "subtitle": "NBrain FinTech",
+      "description": "Parse EMVCo Merchant Payment QR strings and verify ISO/IEC 13239 CRC-16/CCITT-FALSE checksums.",
+      "mode": "view"
+    },
+    {
+      "name": "verify-emirates-id",
+      "title": "Verify UAE Emirates ID (784 Luhn)",
+      "subtitle": "NBrain HealthTech",
+      "description": "Validate 15-digit UAE Emirates IDs (784-YYYY-NNNNNNN-C) for NABIDH, Malaffi, and Riayati workflows.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.88.0",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "eslint": "^8.57.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
